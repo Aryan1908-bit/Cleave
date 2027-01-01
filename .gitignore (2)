@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+separated/
+mixes/
+full-output-*/
+test-output-*/
+SCNet-main/
+*.th
+*.wav
